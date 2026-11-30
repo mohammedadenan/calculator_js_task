@@ -13,7 +13,7 @@ const getResult=()=>{
 
 
 const removeId=()=>{
-    document.getElementById("display").value=""
+    display.value=""
 }
 
 const backSpace=()=>{
